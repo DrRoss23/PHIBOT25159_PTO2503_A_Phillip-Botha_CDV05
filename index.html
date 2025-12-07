@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Phillip Botha — Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Phillip Botha — portfolio: JSLPP Task Management & React Podcast Landing. Built with semantic HTML, responsive CSS and minimal JS."
+    />
+    <meta name="author" content="Phillip-Rossouw Botha" />
+    <meta property="og:title" content="Phillip Botha — Developer Portfolio" />
+    <meta
+      property="og:description"
+      content="JSLPP Task Manager & React Podcast Landing — responsive HTML/CSS portfolio."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/og-image.png" />
+    <link
+      rel="canonical"
+      href="https://yourusername.github.io/cdv05-portfolio/"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="assets/favicon.ico" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <div class="brand">
+          <img src="images/image.png" alt="Phillip Botha" class="avatar" />
+          <div>
+            <h1 class="site-title">Phillip-Rossouw Botha</h1>
+            <p class="site-sub">Frontend Developer — HTML · CSS · JavaScript</p>
+          </div>
+        </div>
+
+        <button
+          id="navToggle"
+          class="nav-toggle"
+          aria-controls="primary-nav"
+          aria-expanded="false"
+          aria-label="Open navigation"
+        >
+          ☰
+        </button>
+
+        <nav
+          id="primary-nav"
+          class="primary-nav"
+          aria-hidden="true"
+          aria-label="Primary"
+        >
+          <ul>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li>
+              <a
+                href="https://github.com/DrRoss23"
+                target="_blank"
+                rel="noopener"
+                >GitHub</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="main-container">
+      <!-- Hero -->
+      <section class="profile-section section-container hero">
+        <img
+          src="images/image.png"
+          alt="Phillip Botha headshot"
+          class="hero-image"
+        />
+        <div class="profile-text">
+          <div class="name">Phillip Botha</div>
+          <div class="description">
+            💡 I’m a junior frontend developer focused on readable code,
+            accessible UI and pragmatic solutions. This portfolio highlights two
+            course projects and my core skills.
+          </div>
+          <p style="margin-top: 8px">
+            <a href="#projects" class="cta">View projects</a>
+          </p>
+        </div>
+      </section>
+
+      <!-- Projects (CDV05 requires at least 2) -->
+      <section id="projects" class="projects-box section-container">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="projects-grid">
+          <article
+            class="project-card"
+            tabindex="0"
+            role="button"
+            data-project="jslpp"
+            aria-labelledby="jslpp-title"
+          >
+            <div class="project-top">
+              <span>JSLPP</span>
+            </div>
+            <strong id="jslpp-title" class="project-title"
+              >JSLPP — Task Management</strong
+            >
+            <div class="project-description">
+              Modular vanilla JavaScript task manager with persistent storage
+              (localStorage), dynamic rendering and accessible forms.
+            </div>
+            <div class="project-tech">
+              <strong>Tech:</strong> HTML · CSS · JavaScript
+            </div>
+            <div class="project-links">
+              <a
+                href="https://github.com/DrRoss23/PHIBOT25159_PTO2503_A_Phillip-Botha__JSLPP"
+                target="_blank"
+                rel="noopener"
+                >Repo</a
+              >
+            </div>
+          </article>
+
+          <article
+            class="project-card"
+            tabindex="0"
+            role="button"
+            data-project="podcast"
+            aria-labelledby="pod-title"
+          >
+            <div class="project-top">
+              <span>React</span>
+            </div>
+            <strong id="pod-title" class="project-title"
+              >React Podcast Landing</strong
+            >
+            <div class="project-description">
+              Responsive React landing page demonstrating API data fetching,
+              reusable components and JSDoc documentation.
+            </div>
+            <div class="project-tech">
+              <strong>Tech:</strong> React · CSS · HTML
+            </div>
+            <div class="project-links">
+              <a
+                href="https://github.com/DrRoss23/PHIBOT25159_PTO2503_A_Phillip-Botha_DJS03"
+                target="_blank"
+                rel="noopener"
+                >Repo</a
+              >
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="skills-box section-container">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-tags">
+          <span class="skill-tag">Semantic HTML</span>
+          <span class="skill-tag">Responsive CSS</span>
+          <span class="skill-tag">Vanilla JS (localStorage)</span>
+          <span class="skill-tag">React (components)</span>
+          <span class="skill-tag">Git & GitHub</span>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="education-section section-container">
+        <h2 class="section-title">About</h2>
+        <div class="education-card">
+          <p>
+            I’m transitioning from technical support into frontend development.
+            I prioritise code clarity, progressive enhancement and accessible
+            interfaces. See my GitHub for more code samples.
+          </p>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="contact-section section-container">
+        <div class="contact-container">
+          <p class="contact-title">Let’s chat</p>
+          <div class="contact-details">
+            <span>philliprossouw9609@gmail.com</span>
+            <span class="divider">|</span>
+            <span>+27 84 242 2824</span>
+            <span class="divider">|</span>
+            <a href="https://github.com/DrRoss23" target="_blank">GitHub</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Project details modal (progressive enhancement) -->
+    <div
+      id="projectModal"
+      class="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+      aria-labelledby="modalTitle"
+    >
+      <div class="modal-panel" role="document">
+        <button id="modalClose" class="modal-close" aria-label="Close">
+          ✕
+        </button>
+        <h3 id="modalTitle">Project</h3>
+        <div id="modalBody" class="modal-body"></div>
+        <div class="modal-actions">
+          <a id="modalRepo" class="btn" href="#" target="_blank" rel="noopener"
+            >View Repo</a
+          >
+          <button id="modalCloseBtn" class="btn secondary">Close</button>
+        </div>
+      </div>
+      <div class="modal-backdrop" data-dismiss="true"></div>
+    </div>
+
+    <script src="scripts.js" defer></script>
+  </body>
+</html>
